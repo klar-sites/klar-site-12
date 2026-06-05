@@ -1,14 +1,262 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>klar-site-12</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
-  </head>
-  <body>
-    <h1>klar-site-12</h1>
-    <p>Edit this page with Klar.</p>
-  </body>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="The Margin Review publishes clean, academic essays on culture, science, history, design, and the public life of ideas." />
+  <title>The Margin Review · Essays for careful readers</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="The Margin Review home">
+        <span class="brand__mark">M</span>
+        <span>The Margin Review</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html" aria-current="page">Home</a>
+        <a class="nav-link" href="post.html">Featured post</a>
+        <a class="nav-link" href="#topics">Topics</a>
+        <a class="nav-link" href="#latest">Latest</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button class="btn btn-outline" type="button" aria-label="Toggle theme">Theme</button>
+        <a class="btn btn-primary" href="#subscribe">Subscribe</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container featured-hero">
+      <a class="featured-hero__media" href="post.html" aria-label="Read The slow return of the public intellectual">
+        <img class="featured-hero__image" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1400&q=80" alt="Researchers gathered around a table with books, papers, and laptops" />
+      </a>
+      <div class="featured-hero__content">
+        <div class="meta-row">
+          <span class="category-tag category-tag--culture">Culture</span>
+          <span>12 min read</span>
+        </div>
+        <h1 class="featured-hero__title">The slow return of the public intellectual</h1>
+        <p class="featured-hero__lead">In an age of short posts and fast outrage, patient essays are finding new readers—and a new kind of authority.</p>
+        <div class="author-row">
+          <img class="avatar avatar-lg" src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=140&q=80" alt="Portrait of Elena Morris" />
+          <span>Elena Morris</span>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a class="btn btn-primary btn-lg" href="post.html">Read featured essay</a>
+          <a class="btn btn-outline btn-lg" href="#latest">Browse latest</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-4 border-t border-b" id="topics" aria-labelledby="topics-heading">
+      <h2 class="sr-only" id="topics-heading">Topics</h2>
+      <div class="topic-strip" aria-label="Scrollable list of topics">
+        <a class="topic-pill" href="#latest">Academia</a>
+        <a class="topic-pill" href="#latest">Reading lists</a>
+        <a class="topic-pill" href="#latest">Field notes</a>
+        <a class="topic-pill" href="#latest">Science studies</a>
+        <a class="topic-pill" href="#latest">Archives</a>
+        <a class="topic-pill" href="#latest">Book criticism</a>
+        <a class="topic-pill" href="#latest">Design history</a>
+        <a class="topic-pill" href="#latest">Public culture</a>
+        <a class="topic-pill" href="#latest">Methods</a>
+        <a class="topic-pill" href="#latest">Universities</a>
+      </div>
+    </section>
+
+    <section class="container section" id="latest" aria-labelledby="latest-heading">
+      <div class="flex items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="badge">Latest</span>
+          <h2 class="text-3xl mt-3" id="latest-heading">Recent essays</h2>
+        </div>
+        <a class="cta-link" href="post.html">Start with the feature →</a>
+      </div>
+
+      <div class="article-grid">
+        <article class="article-card">
+          <a class="article-card__media" href="post.html" aria-label="Read The laboratory notebook as literature">
+            <img class="article-card__image" src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=80" alt="Reader studying at a long library table" />
+          </a>
+          <div class="article-card__body">
+            <div class="flex items-center justify-between gap-3">
+              <span class="category-tag category-tag--science">Science</span>
+              <span class="text-sm text-muted-foreground">5 min read</span>
+            </div>
+            <h3 class="article-card__title"><a href="post.html">The laboratory notebook as literature</a></h3>
+            <p class="article-card__excerpt">How observation, doubt, and revision shape the prose of discovery.</p>
+            <div class="author-row mt-2">
+              <img class="avatar" src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=120&q=80" alt="Portrait of Adrian Vale" />
+              <span>Adrian Vale</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <a class="article-card__media" href="post.html" aria-label="Read When archives learned to speak back">
+            <img class="article-card__image" src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=80" alt="Tall shelves in an old library" />
+          </a>
+          <div class="article-card__body">
+            <div class="flex items-center justify-between gap-3">
+              <span class="category-tag category-tag--history">History</span>
+              <span class="text-sm text-muted-foreground">7 min read</span>
+            </div>
+            <h3 class="article-card__title"><a href="post.html">When archives learned to speak back</a></h3>
+            <p class="article-card__excerpt">A brief history of catalogues, marginalia, and the politics of preservation.</p>
+            <div class="author-row mt-2">
+              <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=80" alt="Portrait of Leah Grant" />
+              <span>Leah Grant</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <a class="article-card__media" href="post.html" aria-label="Read The interface as an editorial argument">
+            <img class="article-card__image" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Laptop and notes on a writing desk" />
+          </a>
+          <div class="article-card__body">
+            <div class="flex items-center justify-between gap-3">
+              <span class="category-tag category-tag--design">Design</span>
+              <span class="text-sm text-muted-foreground">4 min read</span>
+            </div>
+            <h3 class="article-card__title"><a href="post.html">The interface as an editorial argument</a></h3>
+            <p class="article-card__excerpt">Digital reading tools quietly decide what feels urgent, credible, and complete.</p>
+            <div class="author-row mt-2">
+              <img class="avatar" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=120&q=80" alt="Portrait of Noah Patel" />
+              <span>Noah Patel</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <a class="article-card__media" href="post.html" aria-label="Read The footnote as a civic gesture">
+            <img class="article-card__image" src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=900&q=80" alt="Open books stacked on a library table" />
+          </a>
+          <div class="article-card__body">
+            <div class="flex items-center justify-between gap-3">
+              <span class="category-tag category-tag--history">History</span>
+              <span class="text-sm text-muted-foreground">6 min read</span>
+            </div>
+            <h3 class="article-card__title"><a href="post.html">The footnote as a civic gesture</a></h3>
+            <p class="article-card__excerpt">Why citation remains one of the quiet rituals of public trust.</p>
+            <div class="author-row mt-2">
+              <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="Portrait of Jon Bell" />
+              <span>Jon Bell</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <a class="article-card__media" href="post.html" aria-label="Read What peer review cannot measure">
+            <img class="article-card__image" src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=80" alt="Scientific glassware and notebooks in a laboratory" />
+          </a>
+          <div class="article-card__body">
+            <div class="flex items-center justify-between gap-3">
+              <span class="category-tag category-tag--science">Science</span>
+              <span class="text-sm text-muted-foreground">8 min read</span>
+            </div>
+            <h3 class="article-card__title"><a href="post.html">What peer review cannot measure</a></h3>
+            <p class="article-card__excerpt">A short inquiry into confidence, uncertainty, and the social life of published research.</p>
+            <div class="author-row mt-2">
+              <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="Portrait of Mara Chen" />
+              <span>Mara Chen</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <a class="article-card__media" href="post.html" aria-label="Read Reading rooms for the distracted age">
+            <img class="article-card__image" src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=80" alt="A quiet reading room with bookshelves and tables" />
+          </a>
+          <div class="article-card__body">
+            <div class="flex items-center justify-between gap-3">
+              <span class="category-tag category-tag--culture">Culture</span>
+              <span class="text-sm text-muted-foreground">5 min read</span>
+            </div>
+            <h3 class="article-card__title"><a href="post.html">Reading rooms for the distracted age</a></h3>
+            <p class="article-card__excerpt">What libraries can teach digital publications about attention, silence, and welcome.</p>
+            <div class="author-row mt-2">
+              <img class="avatar" src="https://images.unsplash.com/photo-1534751516642-a1af1ef26a56?auto=format&fit=crop&w=120&q=80" alt="Portrait of Nina Okafor" />
+              <span>Nina Okafor</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container py-12" id="subscribe" aria-labelledby="subscribe-heading">
+      <div class="subscribe-panel">
+        <div>
+          <span class="badge">Weekly letter</span>
+          <h2 class="subscribe-panel__title mt-3" id="subscribe-heading">Read fewer things, more carefully.</h2>
+          <p class="subscribe-panel__text mt-3">A Friday digest of essays, books, lectures, and arguments worth sitting with—edited for readers who prefer margins to noise.</p>
+        </div>
+        <form class="form" action="#" method="post">
+          <div class="field">
+            <label class="label" for="email">Email address</label>
+            <input class="input" id="email" name="email" type="email" autocomplete="email" placeholder="reader@example.com" required />
+          </div>
+          <button class="btn btn-primary" type="submit">Subscribe free</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="container section pt-8" aria-labelledby="notebook-heading">
+      <div class="grid lg:grid-cols-2 gap-8">
+        <div class="stack gap-4">
+          <span class="badge">Notebook</span>
+          <h2 class="text-3xl" id="notebook-heading">Brief notes from the desk</h2>
+          <p class="text-muted-foreground text-lg leading-relaxed">Shorter observations on publishing, pedagogy, research habits, and the ordinary rituals that make intellectual work sustainable.</p>
+        </div>
+        <div class="grid gap-4">
+          <article class="bg-card border rounded-xl p-6 shadow-sm">
+            <div class="flex items-center justify-between gap-3 mb-3">
+              <span class="category-tag category-tag--design">Design</span>
+              <span class="text-sm text-muted-foreground">3 min read</span>
+            </div>
+            <h3 class="font-serif text-xl leading-snug"><a href="post.html">A case for smaller publication menus</a></h3>
+            <p class="text-muted-foreground mt-3">Navigation should promise orientation, not a survey of every possible corridor.</p>
+          </article>
+          <article class="bg-card border rounded-xl p-6 shadow-sm">
+            <div class="flex items-center justify-between gap-3 mb-3">
+              <span class="category-tag category-tag--culture">Culture</span>
+              <span class="text-sm text-muted-foreground">4 min read</span>
+            </div>
+            <h3 class="font-serif text-xl leading-snug"><a href="post.html">How the seminar became a format</a></h3>
+            <p class="text-muted-foreground mt-3">The roundtable persists because it turns reading into a shared risk.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="brand__mark">M</span>
+          <span>The Margin Review</span>
+        </a>
+        <p class="text-sm text-muted-foreground mt-3">Essays for readers who still like margins.</p>
+      </div>
+      <nav class="flex flex-wrap gap-4" aria-label="Footer navigation">
+        <a class="footer-link" href="index.html">Home</a>
+        <a class="footer-link" href="post.html">Featured post</a>
+        <a class="footer-link" href="#topics">Topics</a>
+        <a class="footer-link" href="#subscribe">Subscribe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    const themeButtons = document.querySelectorAll('[aria-label="Toggle theme"]');
+    themeButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+      });
+    });
+  </script>
+</body>
 </html>
